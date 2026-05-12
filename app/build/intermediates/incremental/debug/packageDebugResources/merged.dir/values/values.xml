@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="colorBackground">#121212</color>
+    <color name="colorCard">#1E1E1E</color>
+    <color name="colorDanger">#F44336</color>
+    <color name="colorMedium">#FF9800</color>
+    <color name="colorSecure">#4CAF50</color>
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#B3FFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Device Integrity</string>
+    <style name="Base.Theme.DeviceIntegrity" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorSecure</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/colorBackground</item>
+    </style>
+    <style name="Theme.DeviceIntegrity" parent="Base.Theme.DeviceIntegrity"/>
+</resources>

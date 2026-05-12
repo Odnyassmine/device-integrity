@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color colorBackground
+color colorCard
+color colorDanger
+color colorMedium
+color colorSecure
+color colorTextPrimary
+color colorTextSecondary
+color white
+drawable circular_progress
+id btnScan
+id ivRiskIcon
+id rvRisksList
+id scoreProgressBar
+id tvRiskDescription
+id tvRiskRecommendation
+id tvRiskScore
+id tvRiskTitle
+id tvScore
+id tvStatus
+layout activity_main
+layout item_risk_result
+string app_name
+style Base.Theme.DeviceIntegrity
+style Theme.DeviceIntegrity
+xml backup_rules
+xml data_extraction_rules

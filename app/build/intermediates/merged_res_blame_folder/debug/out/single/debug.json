@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.security.deviceintegrity.app-merged_res-38:/layout_activity_main.xml.flat",
+        "source": "com.security.deviceintegrity.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.security.deviceintegrity.app-merged_res-38:/xml_data_extraction_rules.xml.flat",
+        "source": "com.security.deviceintegrity.app-main-40:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.security.deviceintegrity.app-merged_res-38:/xml_backup_rules.xml.flat",
+        "source": "com.security.deviceintegrity.app-main-40:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.security.deviceintegrity.app-merged_res-38:/layout_item_risk_result.xml.flat",
+        "source": "com.security.deviceintegrity.app-main-40:/layout/item_risk_result.xml"
+    },
+    {
+        "merged": "com.security.deviceintegrity.app-merged_res-38:/drawable_circular_progress.xml.flat",
+        "source": "com.security.deviceintegrity.app-main-40:/drawable/circular_progress.xml"
+    }
+]
